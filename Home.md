@@ -1,5 +1,4 @@
-Welcome to the dnsChanger wiki!
-# dnsChanger
+# Welcome to the dnsChanger wiki!
 
 ## how to install
 ### Install with an aur helper
